@@ -149,6 +149,7 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [SpecStream](https://specstream.ai/data) : Live web data engine indexing legal subprocessor disclosures, SEC Form ADV filings, SAM.gov contractors, and 25.9M+ structured datasets across 56 languages with source URLs.
 
 #### Netflix's riskquant
 
