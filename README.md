@@ -148,7 +148,8 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * One-click Audit report generation
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
-  * Open-source first and Very active community 
+  * Open-source first and Very active community
+* [*GRCompliance*](https://github.com/Sectutor/GRCompliance-Core) - Open-source, self-hosted GRC platform for ISO 27001, NIS2 and SOC 2: risk register, controls, policies and audits.
 
 #### Netflix's riskquant
 
