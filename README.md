@@ -149,6 +149,9 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [*au-app-adm-checker*](https://github.com/jeremy665/au-app-adm-checker)
+  * Zero-dependency MIT CLI and ES module for Australian Privacy Act 1988 APP 1.7-1.9 Automated Decision-Making (ADM) governance checks
+  * Generates APP 1.8 privacy policy disclosure clauses and 8-column CSV audit registers
 
 #### Netflix's riskquant
 
