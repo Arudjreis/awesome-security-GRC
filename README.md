@@ -290,6 +290,8 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 * [*Minimslist Risk Management*](https://github.com/magoo/minimalist-risk-management)
   * Ryan McGeehan, a founder/advisor for HackerOne, has developed minimalist documentation to describe a simple risk management program.
+* [*quorumproof-verify*](https://github.com/Quorum-Proof/quorumproof-verify)
+  * Open-source (MIT) Python 3.10+ CLI that verifies SHA-256 and optional Ed25519 release evidence bundle manifests offline with zero required runtime dependencies.
 
 # :microphone: Podcasts
 
