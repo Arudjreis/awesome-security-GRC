@@ -290,6 +290,8 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 * [*Minimslist Risk Management*](https://github.com/magoo/minimalist-risk-management)
   * Ryan McGeehan, a founder/advisor for HackerOne, has developed minimalist documentation to describe a simple risk management program.
+* [*EU Compliance Templates*](https://github.com/Qann-Team/eu-compliance-templates)
+  * Open-source (MIT) bilingual English and Dutch compliance starter templates (Markdown and CSV) for ISO 27001, ISO 42001, EU AI Act, NIS2, DORA, GDPR, and EU Packaging EPR / PPWR (2026).
 
 # :microphone: Podcasts
 
