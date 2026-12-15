@@ -148,7 +148,10 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * One-click Audit report generation
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
-  * Open-source first and Very active community 
+  * Open-source first and Very active community
+* [*Yousecop-GRC-AI-Audit*](https://github.com/Y0C3F/Yousecop-GRC-AI-Audit)
+  * Open-source GRC & AI audit platform covering 28 frameworks (ISO 42001, EU AI Act, ISO 27001, NIST AI RMF, DORA) and 161 controls with PDF/XLSX export.
+
 
 #### Netflix's riskquant
 
