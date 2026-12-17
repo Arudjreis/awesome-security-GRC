@@ -150,6 +150,11 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
 
+* [*DoraFolio*](https://dorafolio.zybric.com/tools/dora-roi-validator)
+  * Free browser-local EU DORA Register of Information (ITS (EU) 2024/2956) xBRL-CSV validator (0 bytes uploaded)
+  * Validates all 15 templates (`B_01.01` through `B_99.01`), `FilingIndicators.csv`, `parameters.csv`, cross-table keys (`R805`/`R807`), and `B_05.02` supply-chain ranks
+  * Live GLEIF LEI status, legal name, and country reconciliation for EBA, BaFin MVP, CSSF eDesk, CBI, and ACPR OneGate filings
+
 #### Netflix's riskquant
 
 [riskquant](https://github.com/Netflix-Skunkworks/riskquant) is a python library used for risk quantification. It can be used to do cool things like calculate annualized loss and generate loss exceedance curve charts.
